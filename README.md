@@ -1,11 +1,17 @@
-My Idiocy knows no bounds
+Hey.
 
-- 👀 I’m interested in too much stuff
-- 🌱 I’m currently learning how to create an interpreter
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: Im tired dude
+Currently I am learning about Machine Learning and Transformers, these papers are quite difficult
+to parse through.
+
+My current (private) project is NVT-widgets, which is meant to be something that helps me structure
+the plot of my stories. Kind of based on the ideas of obsidian, except, open source, written in c++
+and using LMDB for the database mechanism.
+  
+  Coding is an art form. Programming Languages are the instruments. Correctness, performance,
+  maintainability, reliability, and security is how you rate these pieces of art.
+
+  I need to say this, for everyone already knows that software engineering is not dead. But
+  everyone must know that coding is not dead either. Not until I am, at least.
 
 <!---
 vroomb/vroomb is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
